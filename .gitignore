@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Runtime state & secrets
+state/
+logs/
+*.db
+*.db-wal
+*.db-shm
+config.local.json
+config.json
+feishu-live-card.json
+feishu_credentials.json
+
+# Compiled binaries & build artifacts
+*.exe
+*.obj
+*.pdb
+
+# OS & Editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
